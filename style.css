@@ -1,0 +1,49 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    /* background-color: aquamarine ; */
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNNLmvJSp1XWTDnHH62blO-XILAIt00tjb8qM2JobelQ&s=10);
+    display: flex;
+}
+#main #left{
+    width: 45%;
+    height: 100%;
+    background-color: azure;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4rF9YbYmqtaqVQGpKpsAUVnBgPS5H4Gw6CXDgWqYF2w&s=10);
+    background-position: center;
+     background-size: cover;
+}
+#main #right{
+    width: 55%;
+    height: 100%;
+
+    /* background-color: rgb(196, 139, 139); */
+    padding-left: 35px;
+
+}
+#right h1{
+    font-size: 70px;
+    margin-top: 140px;
+    color: black;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#right p{
+    font-size: 20px;
+}
+#right BUTTON{
+    width: 180px;
+    height: 30px;
+    border-radius: 50px;
+    border-color: black;
+    margin-top:20px ;
+    color: black;
+}
